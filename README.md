@@ -11,7 +11,7 @@ Four detection methods are evaluated against the same synthetic releases:
 - **Adaptive status scoring:** Combines operational and security indicators, using a threshold based on application criticality.
 - **Fixed composite scoring:** Uses the same combined score with a constant threshold.
 
-The experiment is a controlled simulation inspired by the patent. It contains no real customer, production, or proprietary banking data.
+The experiment is a controlled simulation, it contains no real customer, production, or proprietary banking data.
 
 ## Dataset overview
 
